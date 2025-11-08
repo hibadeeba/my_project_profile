@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     //mainAxisALignment:MainAxisALignment.spaceBetween,
                     children: [
-                      Text('phone '),
+                      Text('phone ',style: TextStyle(fontSize: 22,color: const Color.fromARGB(255, 58, 42, 47)),),
                       SizedBox(width: 50),
                       Text('777 765 434'),
                     ],
@@ -40,7 +40,9 @@ class MyApp extends StatelessWidget {
                   Divider(),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [Text('Acount'), Text('hibatarr@gmail.com')],
+                    children: [
+                      Text('Acount',style: TextStyle(fontSize: 22,color: const Color.fromARGB(255, 58, 42, 47)),),
+                     Text('hibatarr@gmail.com')],
                   ),
                 ],
               ),
@@ -51,11 +53,39 @@ class MyApp extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Text('skills', textAlign: TextAlign.center),
+                  Text('skills', textAlign: TextAlign.center,style: TextStyle(fontSize: 22,color: const Color.fromARGB(255, 58, 42, 47)),),
                   Divider(),
                   Text(''),
                   Text('english language', textAlign: TextAlign.center),
                   Text('c++', textAlign: TextAlign.center),
+                ],
+              ),
+            ),
+             Divider(),
+            Container(
+              color: Colors.deepPurpleAccent,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text('academic qualifications', textAlign: TextAlign.center,style: TextStyle(fontSize: 22,color: const Color.fromARGB(255, 58, 42, 47)),),
+                  Divider(),
+                  Text('high school diploma', textAlign: TextAlign.center),
+                  Text('bachelore degree', textAlign: TextAlign.center),
+                  
+                ],
+              ),
+            ),
+             Divider(),
+            Container(
+              color: Colors.deepPurpleAccent,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text('practical qualifications', textAlign: TextAlign.center,style: TextStyle(fontSize: 22,color: const Color.fromARGB(255, 58, 42, 47)),),
+                  Divider(),
+                  Text('experience in project management', textAlign: TextAlign.center),
+                  Text('excellent communication skills', textAlign: TextAlign.center),
+                  
                 ],
               ),
             ),
